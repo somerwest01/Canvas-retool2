@@ -1,0 +1,10 @@
+
+#barraEstado {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #eee;
+  padding: 5px;
+  text-align: center;
+  font-weight: bold;
+}

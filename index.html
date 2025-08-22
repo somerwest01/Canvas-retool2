@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Canvas interactivo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Canvas interactivo</h1>
+
+<h4>Objetos</h4>
+<table border="1">
+  <tr>
+    <th># Item</th>
+    <th>Add Conector</th>
+    <th>Agregado L1</th>
+    <th>Agregado L2</th>
+    <th>Trenzado</th>
+  </tr>
+</table>
+
+<h4>Herramientas</h4>
+
+<!-- Botón Crear Línea -->
+<button id="crearLineaBtn">Crear línea</button>
+<button id="borrarLineaBtn">Borrar línea</button>
+
+<br><br>
+<label>Objeto inicio:</label>
+<select>
+  <option>Ninguna</option>
+  <option>Conector</option>
+  <option>Splice</option>
+  <option>BRK</option>
+</select>
+
+<label>Objeto fin:</label>
+<select>
+  <option>Conector</option>
+  <option>Splice</option>
+  <option>BRK</option>
+</select>
+
+<label>Dimensión (mm):</label>
+<input type="number">
+
+<br><br>
+<label># Item:</label>
+<input type="text">
+<button>Agregar a tabla</button>
+
+<!-- Barra de estado -->
+<div id="barraEstado">Estado: Esperando acción</div>
+
+<script src="script.js"></script>
+</body>
+</html>
